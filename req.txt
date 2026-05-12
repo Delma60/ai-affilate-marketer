@@ -1,0 +1,6 @@
+pytrends
+googlesearch-python
+ollama
+schedule
+pandas
+smtplib
